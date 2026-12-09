@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=000000,003B00&stroke=00FF41&strokeWidth=2&height=130&section=header" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00C853&height=130&section=header&v=7" alt="Header" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&duration=3000&pause=1500&color=35E0A1&center=true&vCenter=true&width=800&lines=Mustafa+Saad+Abdulrazzaq" alt="Name" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&duration=3000&pause=1500&color=00FF41&center=true&vCenter=true&width=800&lines=Mustafa+Saad+Abdulrazzaq" alt="Name" />
 </p>
 
 <p align="center">
@@ -53,5 +53,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=003B00,000000&stroke=00FF41&strokeWidth=2&height=90&section=footer" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00C853&height=90&section=footer&v=7" alt="Footer" />
 </p>
