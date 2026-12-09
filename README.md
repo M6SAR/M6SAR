@@ -15,7 +15,7 @@
 <h3 align="center">🛡️ About me</h3>
 
 <p align="center">
-  I specialize in cybersecurity across the whole stack. I secure network paths and Cisco device configurations, harden Linux servers, and write Python, C++, and PHP tools that automate security checks and reduce manual error.<br/>
+  Security problems rarely sit in one place. A weak firewall rule, an unpatched Linux service, and a careless script can add up to the same breach. I approach them together, looking at the network path, the host, and the code that runs on it. error.<br/>
   I'd rather find a weak point before someone else does, and build the tool that keeps it from coming back.
 </p>
 
